@@ -1,0 +1,6 @@
+#,consulta,valido,tipo_detectado,tokens_entrada,tokens_salida,costo_usd,latencia_ms
+1,Presupuesto chico,Sí,presupuesto,828,587,0.000376,3505.3
+2,Presupuesto grande,Sí,presupuesto,906,955,0.000568,4631.5
+3,Consulta de stock,Sí,consulta_stock,821,484,0.000324,2930.7
+4,Confusa,Sí,presupuesto,818,697,0.00043,3668.5
+5,Fuera de tema,Sí,fuera_de_tema,819,110,0.000137,984.6

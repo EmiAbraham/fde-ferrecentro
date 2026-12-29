@@ -1,0 +1,13 @@
+# Secretos 
+.env
+
+#Entorno Virtual 
+.venv/
+
+#Archivos Python
+__pycache__/
+*.__pycache__
+
+#Logs
+*.log 
+
